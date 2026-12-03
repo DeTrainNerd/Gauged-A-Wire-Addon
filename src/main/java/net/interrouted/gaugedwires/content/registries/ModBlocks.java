@@ -1,11 +1,25 @@
 package net.interrouted.gaugedwires.content.registries;
 
 import net.interrouted.gaugedwires.GaugedWires;
+import net.interrouted.gaugedwires.content.devices.BaseBatteryBlock;
+import net.interrouted.gaugedwires.content.devices.BatteryParameters;
 import net.minecraft.world.level.block.Block;
+import net.neoforged.bus.api.IEventBus;
+import net.neoforged.neoforge.registries.DeferredBlock;
 import net.neoforged.neoforge.registries.DeferredRegister;
+import org.patryk3211.powergrid.electricity.battery.BatterySpec;
 
 public class ModBlocks {
     public static final DeferredRegister<Block> BLOCKS = DeferredRegister.createBlocks(GaugedWires.MODID);
 
+    public static final DeferredBlock<BaseBatteryBlock> LITHIUM_BATTERY_12V = createBattery("lithium_battery_12v", BatteryParameters.LITHIUM_BATTERY_12V);
+    public static final DeferredBlock<BaseBatteryBlock> LITHIUM_BATTERY_24V = createBattery("lithium_battery_24v", BatteryParameters.LITHIUM_BATTERY_24V);
 
+    private static DeferredBlock<BaseBatteryBlock> createBattery(String id, BatterySpec spec) {
+        return (DeferredBlock<BaseBatteryBlock>) BLOCKS.register(id, () -> new BaseBatteryBlock(spec));
+    }
+
+    public static void register(IEventBus eventBus) {
+        BLOCKS.register(eventBus);
+    }
 }

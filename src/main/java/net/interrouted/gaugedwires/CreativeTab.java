@@ -191,7 +191,9 @@ public class CreativeTab {
             .icon(() -> new ItemStack(ModItems.CREATIVE_WIRE.get()))
             .displayItems((parameters, output) -> {
                 add(output,
-                        ModItems.FILM_LIGHT_BULB
+                        ModItems.FILM_LIGHT_BULB,
+                        ModItems.LITHIUM_BATTERY_12V,
+                        ModItems.LITHIUM_BATTERY_24V
                 );
 
             })

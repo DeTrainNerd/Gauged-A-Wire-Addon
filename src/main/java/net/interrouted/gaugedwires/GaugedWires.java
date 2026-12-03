@@ -1,6 +1,8 @@
 package net.interrouted.gaugedwires;
 
 import com.mojang.logging.LogUtils;
+import net.interrouted.gaugedwires.content.registries.ModBlockEntities;
+import net.interrouted.gaugedwires.content.registries.ModBlocks;
 import net.interrouted.gaugedwires.content.registries.ModItems;
 import net.neoforged.bus.api.IEventBus;
 import net.neoforged.bus.api.SubscribeEvent;
@@ -19,7 +21,8 @@ public class GaugedWires {
     // FML will recognize some parameter types like IEventBus or ModContainer and pass them in automatically.
     public GaugedWires(IEventBus modEventBus, ModContainer modContainer) {
         ModItems.register(modEventBus);
-        //ComponentItems.register(modEventBus);
+        ModBlocks.register(modEventBus);
+        ModBlockEntities.register(modEventBus);
         CreativeTab.register(modEventBus);
     }
 
