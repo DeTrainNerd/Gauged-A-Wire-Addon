@@ -193,7 +193,10 @@ public class CreativeTab {
                 add(output,
                         ModItems.FILM_LIGHT_BULB,
                         ModItems.LITHIUM_BATTERY_12V,
-                        ModItems.LITHIUM_BATTERY_24V
+                        ModItems.LITHIUM_BATTERY_24V,
+                        ModItems.LITHIUM_BATTERY_48V,
+                        ModItems.LITHIUM_BATTERY_120V,
+                        ModItems.LITHIUM_BATTERY_240V
                 );
 
             })

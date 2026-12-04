@@ -16,7 +16,10 @@ public class ModBlockEntities {
             () -> BlockEntityType.Builder.of(
                     BaseBatteryBlockEntity::new,
                     ModBlocks.LITHIUM_BATTERY_12V.get(),
-                    ModBlocks.LITHIUM_BATTERY_24V.get()
+                    ModBlocks.LITHIUM_BATTERY_24V.get(),
+                    ModBlocks.LITHIUM_BATTERY_48V.get(),
+                    ModBlocks.LITHIUM_BATTERY_120V.get(),
+                    ModBlocks.LITHIUM_BATTERY_240V.get()
             ).build(null)
     );
 

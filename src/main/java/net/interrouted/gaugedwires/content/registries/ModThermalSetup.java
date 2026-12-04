@@ -35,6 +35,9 @@ public class ModThermalSetup {
 
     private static boolean isBattery(Block block) {
         return block == ModBlocks.LITHIUM_BATTERY_12V.get()
-                || block == ModBlocks.LITHIUM_BATTERY_24V.get();
+                || block == ModBlocks.LITHIUM_BATTERY_24V.get()
+                || block == ModBlocks.LITHIUM_BATTERY_48V.get()
+                || block == ModBlocks.LITHIUM_BATTERY_120V.get()
+                || block == ModBlocks.LITHIUM_BATTERY_240V.get();
     };
 }
