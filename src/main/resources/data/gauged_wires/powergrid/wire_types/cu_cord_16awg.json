@@ -3,7 +3,7 @@
   "itemsPerMeter":  0.5,
   "maximumLength": 16,
   "thermalMass":  2.5,
-  "maximumCurrent":  14,
+  "maximumCurrent":  20,
   "texture":  "powergrid:textures/special/insulated_wire.png",
   "horizontalCoefficient": 1.01,
   "verticalCoefficient": 1.01,
