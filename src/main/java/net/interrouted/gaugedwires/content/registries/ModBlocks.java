@@ -14,9 +14,9 @@ public class ModBlocks {
 
     public static final DeferredBlock<BaseBatteryBlock> LITHIUM_BATTERY_12V = createBattery("lithium_battery_12v", BatteryParameters.LITHIUM_BATTERY_12V);
     public static final DeferredBlock<BaseBatteryBlock> LITHIUM_BATTERY_24V = createBattery("lithium_battery_24v", BatteryParameters.LITHIUM_BATTERY_24V);
-    public static final DeferredBlock<BaseBatteryBlock> LITHIUM_BATTERY_48V = createBattery("lithium_battery_12v", BatteryParameters.LITHIUM_BATTERY_48V);
-    public static final DeferredBlock<BaseBatteryBlock> LITHIUM_BATTERY_120V = createBattery("lithium_battery_12v", BatteryParameters.LITHIUM_BATTERY_120V);
-    public static final DeferredBlock<BaseBatteryBlock> LITHIUM_BATTERY_240V = createBattery("lithium_battery_12v", BatteryParameters.LITHIUM_BATTERY_240V);
+    public static final DeferredBlock<BaseBatteryBlock> LITHIUM_BATTERY_48V = createBattery("lithium_battery_48v", BatteryParameters.LITHIUM_BATTERY_48V);
+    public static final DeferredBlock<BaseBatteryBlock> LITHIUM_BATTERY_120V = createBattery("lithium_battery_120v", BatteryParameters.LITHIUM_BATTERY_120V);
+    public static final DeferredBlock<BaseBatteryBlock> LITHIUM_BATTERY_240V = createBattery("lithium_battery_240v", BatteryParameters.LITHIUM_BATTERY_240V);
 
     private static DeferredBlock<BaseBatteryBlock> createBattery(String id, BatterySpec spec) {
         return (DeferredBlock<BaseBatteryBlock>) BLOCKS.register(id, () -> new BaseBatteryBlock(spec));
