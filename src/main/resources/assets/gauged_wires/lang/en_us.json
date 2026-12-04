@@ -4,6 +4,13 @@
   "item.gauged_wires.creative_wire": "Creative Wire",
   "item.gauged_wires.creative_cord": "Creative Cord",
 
+  "item.gauged_wires.film_light_bulb": "Film Light Bulb",
+  "block.gauged_wires.lithium_battery_12v": "12V Lithium Battery",
+  "block.gauged_wires.lithium_battery_24v": "24V Lithium Battery",
+  "block.gauged_wires.lithium_battery_48v": "48V Lithium Battery",
+  "block.gauged_wires.lithium_battery_120v": "12-V Lithium Battery",
+  "block.gauged_wires.lithium_battery_240v": "240V Lithium Battery",
+
   "item.gauged_wires.draw_plate_18awg": "18 AWG Draw Plate",
   "item.gauged_wires.draw_plate_16awg": "16 AWG Draw Plate",
   "item.gauged_wires.draw_plate_14awg": "14 AWG Draw Plate",
