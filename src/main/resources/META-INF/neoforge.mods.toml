@@ -12,7 +12,7 @@ loaderVersion="[1,)" #mandatory
 
 # The license for you mod. This is mandatory metadata and allows for easier comprehension of your redistributive properties.
 # Review your options at https://choosealicense.com/. All rights reserved is the default copyright stance, and is thus the default here.
-license="All Rights Reserved"
+license="GNU GPL v3"
 
 # A URL to refer people to when problems occur with this mod
 #issueTrackerURL="https://change.me.to.your.issue.tracker.example.invalid/" #optional
@@ -52,6 +52,6 @@ Adds multiple sizes of wire to Create: Power Grid
 [[dependencies.gauged_wires]]
 modId = "powergrid"
 type = "required"
-versionRange = "[0.6.2,)"
+versionRange = "[0.6.2,0.7.0)"
 ordering = "AFTER"
 side = "BOTH"
