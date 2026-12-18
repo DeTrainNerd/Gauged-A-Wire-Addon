@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "gauged_wires:lithium_battery_12v"
+    },
+    {
+      "item": "gauged_wires:lithium_battery_12v"
+    },
+    {
+      "item": "gauged_wires:lithium_battery_12v"
+    },
+    {
+      "item": "gauged_wires:lithium_battery_12v"
+    }
+  ],
+  "result": {
+    "count": 1,
+    "id": "gauged_wires:lithium_battery_48v"
+  }
+}

@@ -4,6 +4,7 @@ package net.interrouted.gaugedwires.datagen;
 import net.interrouted.gaugedwires.GaugedWires;
 import net.interrouted.gaugedwires.datagen.recipes.Deploying;
 import net.interrouted.gaugedwires.datagen.recipes.SequencedAssembly;
+import net.interrouted.gaugedwires.datagen.recipes.CraftingRecipes;
 import net.minecraft.core.HolderLookup;
 import net.minecraft.data.DataGenerator;
 import net.minecraft.data.PackOutput;
@@ -23,17 +24,17 @@ public class ModDataGenerator {
 
         generator.addProvider(
                 event.includeServer(),
-                new WireRecipeProvider(output, lookupProvider)
-        );
-
-        generator.addProvider(
-                event.includeServer(),
                 new Deploying(output, lookupProvider)
         );
 
         generator.addProvider(
                 event.includeServer(),
                 new SequencedAssembly(output, lookupProvider)
+        );
+
+        generator.addProvider(
+                event.includeServer(),
+                new CraftingRecipes(output, lookupProvider)
         );
     }
 }

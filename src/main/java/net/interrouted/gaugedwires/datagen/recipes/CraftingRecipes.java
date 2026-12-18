@@ -1,6 +1,8 @@
-package net.interrouted.gaugedwires.datagen;
+package net.interrouted.gaugedwires.datagen.recipes;
+
 
 import net.interrouted.gaugedwires.GaugedWires;
+import net.interrouted.gaugedwires.content.registries.ModBlocks;
 import net.interrouted.gaugedwires.content.registries.ModItems;
 import net.minecraft.core.HolderLookup;
 import net.minecraft.core.registries.Registries;
@@ -15,17 +17,40 @@ import net.minecraft.world.item.crafting.Ingredient;
 import java.util.List;
 import java.util.concurrent.CompletableFuture;
 
-public class WireRecipeProvider extends RecipeProvider {
-    public WireRecipeProvider(PackOutput output, CompletableFuture<HolderLookup.Provider> lookupProvider) {
+public class CraftingRecipes extends RecipeProvider {
+    public CraftingRecipes(PackOutput output, CompletableFuture<HolderLookup.Provider> lookupProvider) {
         super(output, lookupProvider);
     }
 
-    @Override
-    protected void buildRecipes(RecipeOutput output) {
+    public void buildRecipes(RecipeOutput output) {
+        shapeless(output);
         StripWires(output);
         CordCrafting(output);
         CordUncrafting(output);
         DrawPlateCrafting(output);
+    }
+
+    private void shapeless(RecipeOutput output) {
+        ShapelessRecipeBuilder.shapeless(RecipeCategory.MISC, ModBlocks.LITHIUM_BATTERY_24V)
+                .requires(ModBlocks.LITHIUM_BATTERY_12V)
+                .requires(ModBlocks.LITHIUM_BATTERY_12V)
+                .unlockedBy("has_lithium_12v_battery", has(ModBlocks.LITHIUM_BATTERY_12V))
+                .save(output, ResourceLocation.fromNamespaceAndPath(GaugedWires.MODID, "crafting/shapeless/lithium_battery_24v"))
+        ;
+        ShapelessRecipeBuilder.shapeless(RecipeCategory.MISC, ModBlocks.LITHIUM_BATTERY_48V)
+                .requires(ModBlocks.LITHIUM_BATTERY_12V)
+                .requires(ModBlocks.LITHIUM_BATTERY_12V)
+                .requires(ModBlocks.LITHIUM_BATTERY_12V)
+                .requires(ModBlocks.LITHIUM_BATTERY_12V)
+                .unlockedBy("has_lithium_12v_battery", has(ModBlocks.LITHIUM_BATTERY_12V))
+                .save(output, ResourceLocation.fromNamespaceAndPath(GaugedWires.MODID, "crafting/shapeless/lithium_battery_48v"))
+        ;
+        ShapelessRecipeBuilder.shapeless(RecipeCategory.MISC, ModBlocks.LITHIUM_BATTERY_240V)
+                .requires(ModBlocks.LITHIUM_BATTERY_120V)
+                .requires(ModBlocks.LITHIUM_BATTERY_120V)
+                .unlockedBy("has_lithium_120v_battery", has(ModBlocks.LITHIUM_BATTERY_120V))
+                .save(output, ResourceLocation.fromNamespaceAndPath(GaugedWires.MODID, "crafting/shapeless/lithium_battery_240v"))
+        ;
     }
 
     private void StripWires(RecipeOutput output) {
@@ -176,9 +201,9 @@ public class WireRecipeProvider extends RecipeProvider {
 
         for (CordStripEntry entry : WireStripEntries) {
             SingleItemRecipeBuilder.stonecutting(
-                    Ingredient.of(entry.input()),
-                    RecipeCategory.MISC,
-                    entry.output()
+                            Ingredient.of(entry.input()),
+                            RecipeCategory.MISC,
+                            entry.output()
                     ).unlockedBy("has_" + entry.size(), has(entry.input()))
                     .save(output, ResourceLocation.fromNamespaceAndPath(GaugedWires.MODID, "stonecutting/strip_" + entry.size() + "_cord"));
         }
@@ -209,5 +234,4 @@ public class WireRecipeProvider extends RecipeProvider {
                     .save(output, ResourceLocation.fromNamespaceAndPath(GaugedWires.MODID, "stonecutting/drawplates/" + entry.size() + "_draw_plate"));
         }
     }
-
 }

@@ -51,5 +51,22 @@ public class SequencedAssembly extends SequencedAssemblyRecipeGen {
                 .addStep(DeployerApplicationRecipe::new, d -> d.require(Items.CHARCOAL))
                 .addStep(PressingRecipe::new, p -> p)
         );
+
+        create("sequenced_assembly/lithium_battery_120v", i -> i.require(ModdedBlocks.CONDUCTIVE_CASING)
+                .transitionTo(ModItems.INCOMPLETE_LITHIUM_BATTERY)
+                .addOutput(ModBlocks.LITHIUM_BATTERY_120V, 100)
+                .addOutput(ModdedBlocks.CONDUCTIVE_CASING, 5)
+                .addOutput(Items.CHARCOAL, 2)
+                .addOutput(AllItems.IRON_SHEET.get(), 2)
+                .addOutput(ModItems.BATTERY_ELECTRODE, 5)
+                .loops(1)
+                .addStep(CuttingRecipe::new, s -> s)
+                .addStep(DeployerApplicationRecipe::new, d -> d.require(ModItems.BATTERY_ELECTRODE))
+                .addStep(DeployerApplicationRecipe::new, d -> d.require(ModItems.BATTERY_ELECTRODE))
+                .addStep(DeployerApplicationRecipe::new, d -> d.require(ModItems.BATTERY_ELECTRODE))
+                .addStep(DeployerApplicationRecipe::new, d -> d.require(ModItems.BATTERY_ELECTRODE))
+                .addStep(FillingRecipe::new, f -> f.require((FlowingFluid) ModdedFluids.acid(), 500))
+                .addStep(MagnetizingRecipe::new, m -> m)
+        );
     }
 }

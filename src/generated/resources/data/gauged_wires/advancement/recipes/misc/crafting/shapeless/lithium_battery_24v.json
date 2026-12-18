@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_lithium_12v_battery": {
+      "conditions": {
+        "items": [
+          {
+            "items": "gauged_wires:lithium_battery_12v"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "gauged_wires:crafting/shapeless/lithium_battery_24v"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_lithium_12v_battery"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "gauged_wires:crafting/shapeless/lithium_battery_24v"
+    ]
+  }
+}
