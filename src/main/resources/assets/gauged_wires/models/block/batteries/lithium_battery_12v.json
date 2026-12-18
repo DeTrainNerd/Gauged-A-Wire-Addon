@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/cube_column",
+  "textures": {
+    "end": "gauged_wires:block/batteries/battery_top",
+    "side": "gauged_wires:block/batteries/battery_side"
+  }
+}

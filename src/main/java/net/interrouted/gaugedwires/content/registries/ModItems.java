@@ -3,6 +3,7 @@ package net.interrouted.gaugedwires.content.registries;
 import net.interrouted.gaugedwires.GaugedWires;
 import net.interrouted.gaugedwires.content.devices.BaseBatteryItem;
 import net.interrouted.gaugedwires.content.devices.FilmLightBulb;
+import net.interrouted.gaugedwires.content.items.BaseItem;
 import net.minecraft.world.item.Item;
 import net.neoforged.bus.api.IEventBus;
 import net.neoforged.neoforge.registries.DeferredItem;
@@ -22,7 +23,10 @@ public class ModItems {
     public static final DeferredItem<BaseBatteryItem> LITHIUM_BATTERY_120V = ITEMS.register("lithium_battery_120v", () -> new BaseBatteryItem(ModBlocks.LITHIUM_BATTERY_120V.get(), new Item.Properties()));
     public static final DeferredItem<BaseBatteryItem> LITHIUM_BATTERY_240V = ITEMS.register("lithium_battery_240v", () -> new BaseBatteryItem(ModBlocks.LITHIUM_BATTERY_240V.get(), new Item.Properties()));
 
+    public static final DeferredItem<Item> BATTERY_ELECTRODE = ITEMS.register("battery_electrode", BaseItem::new);
+    public static final DeferredItem<Item> INCOMPLETE_BATTERY_ELECTRODE = ITEMS.register("incomplete_battery_electrode", BaseItem::new);
 
+    // TODO: dont have 30000 wire classes
     // add wires here, following this format
     // public static final DeferredItem<Item> ITEM_ID = registerItem("item_id", ItemClass::new);
     public static final DeferredItem<Item> CREATIVE_WIRE = registerItem("creative_wire", CreativeWire::new);

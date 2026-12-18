@@ -1,0 +1,109 @@
+{
+  "type": "create:sequenced_assembly",
+  "ingredient": {
+    "item": "powergrid:conductive_casing"
+  },
+  "results": [
+    {
+      "chance": 100.0,
+      "id": "gauged_wires:lithium_battery_12v"
+    },
+    {
+      "chance": 5.0,
+      "id": "powergrid:conductive_casing"
+    },
+    {
+      "chance": 2.0,
+      "id": "minecraft:charcoal"
+    },
+    {
+      "chance": 2.0,
+      "id": "create:iron_sheet"
+    },
+    {
+      "chance": 2.0,
+      "id": "gauged_wires:battery_electrode"
+    }
+  ],
+  "sequence": [
+    {
+      "type": "create:cutting",
+      "ingredients": [
+        {
+          "item": "gauged_wires:incomplete_battery_electrode"
+        }
+      ],
+      "results": [
+        {
+          "id": "gauged_wires:incomplete_battery_electrode"
+        }
+      ]
+    },
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "item": "gauged_wires:incomplete_battery_electrode"
+        },
+        {
+          "item": "gauged_wires:battery_electrode"
+        }
+      ],
+      "results": [
+        {
+          "id": "gauged_wires:incomplete_battery_electrode"
+        }
+      ]
+    },
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "item": "gauged_wires:incomplete_battery_electrode"
+        },
+        {
+          "item": "gauged_wires:battery_electrode"
+        }
+      ],
+      "results": [
+        {
+          "id": "gauged_wires:incomplete_battery_electrode"
+        }
+      ]
+    },
+    {
+      "type": "create:filling",
+      "ingredients": [
+        {
+          "item": "gauged_wires:incomplete_battery_electrode"
+        },
+        {
+          "type": "neoforge:single",
+          "amount": 250,
+          "fluid": "powergrid:acid"
+        }
+      ],
+      "results": [
+        {
+          "id": "gauged_wires:incomplete_battery_electrode"
+        }
+      ]
+    },
+    {
+      "type": "powergrid:magnetization",
+      "ingredients": [
+        {
+          "item": "gauged_wires:incomplete_battery_electrode"
+        }
+      ],
+      "results": [
+        {
+          "id": "gauged_wires:incomplete_battery_electrode"
+        }
+      ]
+    }
+  ],
+  "transitional_item": {
+    "id": "gauged_wires:incomplete_battery_electrode"
+  }
+}

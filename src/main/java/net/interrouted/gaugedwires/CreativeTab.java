@@ -196,7 +196,8 @@ public class CreativeTab {
                         ModItems.LITHIUM_BATTERY_24V,
                         ModItems.LITHIUM_BATTERY_48V,
                         ModItems.LITHIUM_BATTERY_120V,
-                        ModItems.LITHIUM_BATTERY_240V
+                        ModItems.LITHIUM_BATTERY_240V,
+                        ModItems.BATTERY_ELECTRODE
                 );
 
             })
