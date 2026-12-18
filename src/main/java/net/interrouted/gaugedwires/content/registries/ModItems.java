@@ -25,6 +25,7 @@ public class ModItems {
 
     public static final DeferredItem<Item> BATTERY_ELECTRODE = ITEMS.register("battery_electrode", BaseItem::new);
     public static final DeferredItem<Item> INCOMPLETE_BATTERY_ELECTRODE = ITEMS.register("incomplete_battery_electrode", BaseItem::new);
+    public static final DeferredItem<Item> INCOMPLETE_LITHIUM_BATTERY = ITEMS.register("incomplete_lithium_battery", BaseItem::new);
 
     // TODO: dont have 30000 wire classes
     // add wires here, following this format

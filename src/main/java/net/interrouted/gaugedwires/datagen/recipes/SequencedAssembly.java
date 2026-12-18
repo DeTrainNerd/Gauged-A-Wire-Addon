@@ -28,7 +28,7 @@ public class SequencedAssembly extends SequencedAssemblyRecipeGen {
 
     private void buldRecipes() {
         create("sequenced_assembly/lithium_battery_12v", i -> i.require(ModdedBlocks.CONDUCTIVE_CASING)
-                .transitionTo(ModItems.INCOMPLETE_BATTERY_ELECTRODE)
+                .transitionTo(ModItems.INCOMPLETE_LITHIUM_BATTERY)
                 .addOutput(ModBlocks.LITHIUM_BATTERY_12V, 100)
                 .addOutput(ModdedBlocks.CONDUCTIVE_CASING, 5)
                 .addOutput(Items.CHARCOAL, 2)

@@ -1,0 +1,12 @@
+{
+  "parent": "minecraft:block/cube",
+  "textures": {
+    "particle": "powergrid:block/conductive_casing",
+    "north": "powergrid:block/conductive_casing",
+    "south": "powergrid:block/conductive_casing",
+    "east": "powergrid:block/conductive_casing",
+    "west": "powergrid:block/conductive_casing",
+    "up": "minecraft:block/black_concrete",
+    "down": "powergrid:block/conductive_casing"
+  }
+}
