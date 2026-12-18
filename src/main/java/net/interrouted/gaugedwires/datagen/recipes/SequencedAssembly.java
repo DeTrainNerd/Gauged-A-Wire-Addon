@@ -23,10 +23,10 @@ import java.util.concurrent.CompletableFuture;
 public class SequencedAssembly extends SequencedAssemblyRecipeGen {
     public SequencedAssembly(PackOutput output, CompletableFuture<HolderLookup.Provider> lookupProvider) {
         super(output, lookupProvider, GaugedWires.MODID);
-        buldRecipes();
+        buildRecipes();
     }
 
-    private void buldRecipes() {
+    private void buildRecipes() {
         create("sequenced_assembly/lithium_battery_12v", i -> i.require(ModdedBlocks.CONDUCTIVE_CASING)
                 .transitionTo(ModItems.INCOMPLETE_LITHIUM_BATTERY)
                 .addOutput(ModBlocks.LITHIUM_BATTERY_12V, 100)
