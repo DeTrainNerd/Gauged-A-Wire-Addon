@@ -1,3 +1,4 @@
+This table has the ampacity of each wire that is added. Gauge refers to either AWG or kcmil (which is the wire's size)
 | Gauge | Insulated Cu | Insulated Al | Bare Cu | Bare Al |
 |-------|--------------|--------------|---------|---------|
 | 18    | 7            | -            | 14      | -       |
