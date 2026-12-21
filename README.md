@@ -12,6 +12,7 @@ These wires don't joke around! Check out [the wirechart](WIRECHART.md) to see mo
 - A creative wire and cord variant with very little resistance and a ludicrous ampacity
 - Aluminum wires with gauges from 14 AWG to 2000 MCM (2mm² to 1014mm²)
 - Copper and Aluminum Cords with gauges from 14 AWG up to 1 AWG
+- Batteries resembling LiFePO4 chemistry batteries (see [the voltage chart](battery%20voltage%20chart.png))
 
 ## What is soon to be added:
 
