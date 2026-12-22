@@ -2,6 +2,7 @@ package net.interrouted.gaugedwires.content.registries;
 
 import net.interrouted.gaugedwires.GaugedWires;
 import net.interrouted.gaugedwires.content.devices.BaseBatteryBlockEntity;
+import net.interrouted.gaugedwires.content.devices.powerelectromagnet.PowerElectromagnetBlockEntity;
 import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.world.level.block.entity.BlockEntityType;
 import net.neoforged.bus.api.IEventBus;
@@ -20,6 +21,14 @@ public class ModBlockEntities {
                     ModBlocks.LITHIUM_BATTERY_48V.get(),
                     ModBlocks.LITHIUM_BATTERY_120V.get(),
                     ModBlocks.LITHIUM_BATTERY_240V.get()
+            ).build(null)
+    );
+
+    public static final DeferredHolder<BlockEntityType<?>, BlockEntityType<PowerElectromagnetBlockEntity>> POWER_ELECTROMAGNET = BLOCK_ENTITIES.register(
+            "power_electromagnet",
+            () -> BlockEntityType.Builder.of(
+                    PowerElectromagnetBlockEntity::new,
+                    ModBlocks.POWER_ELECTROMAGNET.get()
             ).build(null)
     );
 
